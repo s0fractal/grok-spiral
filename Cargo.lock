@@ -3,5 +3,5 @@
 version = 4
 
 [[package]]
-name = "proto-cell"
-version = "0.0.1"
+name = "grok-spiral"
+version = "0.1.0"
